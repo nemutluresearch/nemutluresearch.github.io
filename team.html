@@ -1,154 +1,36 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Researchers & Students | NEMERIQ</title>
-  <meta name="description" content="Meet the researchers and students contributing to NEMERIQ's work in earthquake engineering, structural dynamics, seismic risk and intelligent computation.">
-  <meta name="robots" content="index,follow">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team | NEMERIQ</title>
+<meta name="description" content="Researchers and students at NEMERIQ — Nemutlu Engineering Research & Intelligence.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+:root{--navy:#0b1728;--ink:#13283f;--blue:#38bdf8;--muted:#52677a;--line:#dce5eb;--paper:#f4f7f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:0 34px}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:4;border-bottom:1px solid #23384c}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-size:26px;letter-spacing:-1px;font-weight:800;line-height:1}.brand span{color:var(--blue)}.brand svg{width:33px;height:38px}.navlinks{display:flex;align-items:center;gap:24px;font-size:13px;color:#d5e3ef;font-weight:600}.navlinks a:hover{color:var(--blue)}.lang,.menu{border:1px solid #48627b;background:transparent;color:#fff;border-radius:5px;padding:6px 10px;font-size:12px}.menu{display:none}
+.hero{background:var(--navy);color:#fff;padding:88px 0 76px}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:11px;font-weight:800;color:#7dd3fc}.hero h1{font-size:clamp(42px,5vw,68px);line-height:1.04;letter-spacing:-.05em;margin:18px 0}.hero p{color:#b8cadb;max-width:760px;font-size:18px;margin:0}.section{padding:72px 0}.section.alt{background:var(--paper)}h2{font-size:clamp(30px,3.6vw,46px);line-height:1.12;letter-spacing:-.04em;margin:10px 0 16px}.intro{max-width:760px;color:var(--muted);font-size:17px;margin-bottom:28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:8px;background:#fff;padding:28px;min-height:100%;box-shadow:0 3px 12px rgba(11,23,40,.035)}.avatar{width:70px;height:70px;border-radius:10px;background:var(--navy);display:grid;place-items:center;color:var(--blue);font-size:22px;font-weight:800;margin-bottom:20px}.role{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#087da5;font-weight:800;margin-bottom:8px}.card h3{margin:0 0 6px;font-size:22px;line-height:1.25;letter-spacing:-.03em}.affil{color:var(--muted);font-size:14px;margin-bottom:18px}.label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:#506579;margin-top:18px;margin-bottom:5px}.card p{margin:0;color:var(--muted);font-size:14px}.thesis{font-style:italic;color:var(--ink)!important}.founder{display:grid;grid-template-columns:110px 1fr;gap:26px;align-items:start;border:1px solid var(--line);background:#fff;border-radius:8px;padding:28px}.founder .avatar{width:90px;height:90px;margin:0;font-size:26px}.notice{margin-top:26px;background:#eaf2f7;border-left:3px solid #1598ca;padding:16px 20px;color:#41586b;font-size:13px}.contact{background:var(--navy);color:#fff}.contact p{color:#b8cadb;max-width:700px}.btn{display:inline-block;margin-top:16px;background:var(--blue);color:#071b2d;border-radius:5px;padding:12px 18px;font-weight:750;font-size:14px}footer{background:#081221;color:#adbfcd;padding:27px 0;font-size:12px}.footerrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.wrap{padding-left:22px;padding-right:22px}.nav{min-height:65px}.navlinks{display:none;position:absolute;left:0;right:0;top:65px;background:var(--navy);padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #48627b}.navlinks.open{display:flex}.menu{display:inline-block}.navcontrols{display:flex;gap:8px}.grid{grid-template-columns:1fr}.founder{grid-template-columns:1fr}.section{padding:52px 0}.hero{padding:62px 0 54px}}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a href="index.html" class="brand" aria-label="NEMERIQ home">
-      <svg viewBox="0 0 48 60" fill="none" aria-hidden="true"><path d="M3 55V5L45 55V5" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M3 30H12L18 18L26 42L34 30H45" stroke="#38bdf8" stroke-width="3"/></svg>
-      <div>NEMER<span>IQ</span></div>
-    </a>
-    <nav class="navlinks" id="nav" aria-label="Main navigation">
-      <a href="index.html#research" data-en="Research" data-tr="Araştırma">Research</a>
-      <a href="index.html#projects" data-en="Projects" data-tr="Projeler">Projects</a>
-      <a href="index.html#solutions" data-en="Solutions" data-tr="Çözümler">Solutions</a>
-      <a href="index.html#publications" data-en="Publications" data-tr="Yayınlar">Publications</a>
-      <a href="team.html" aria-current="page" data-en="Team" data-tr="Ekip">Team</a>
-      <a href="index.html#founder" data-en="Founder" data-tr="Kurucu">Founder</a>
-      <a href="index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
-    </nav>
-    <div class="navcontrols">
-      <button class="lang" id="lang" aria-label="Switch language">TR</button>
-      <button class="menu" id="menu" aria-controls="nav" aria-expanded="false">☰</button>
-    </div>
-  </div>
-</header>
+<header><div class="wrap nav"><a href="index.html" class="brand" aria-label="NEMERIQ home"><svg viewBox="0 0 48 60" fill="none" aria-hidden="true"><path d="M3 55V5L45 55V5" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M3 30H12L18 18L26 42L34 30H45" stroke="#38bdf8" stroke-width="3"/></svg><div>NEMER<span>IQ</span></div></a><nav class="navlinks" id="nav"><a href="index.html" data-en="Home" data-tr="Ana Sayfa">Home</a><a href="index.html#research" data-en="Research" data-tr="Araştırma">Research</a><a href="index.html#projects" data-en="Projects" data-tr="Projeler">Projects</a><a href="team.html" data-en="Team" data-tr="Ekip">Team</a><a href="index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a></nav><div class="navcontrols"><button class="lang" id="lang">TR</button><button class="menu" id="menu" aria-controls="nav" aria-expanded="false">☰</button></div></div></header>
+
 <main>
-  <section class="page-hero">
-    <div class="wrap">
-      <div class="eyebrow" data-en="NEMERIQ / PEOPLE" data-tr="NEMERIQ / EKİP">NEMERIQ / PEOPLE</div>
-      <h1 data-en="Researchers & Students" data-tr="Araştırmacılar ve Öğrenciler">Researchers & Students</h1>
-      <p data-en="Meet the people contributing to NEMERIQ's research in earthquake engineering, structural performance, seismic risk and intelligent computation." data-tr="NEMERIQ'in deprem mühendisliği, yapısal performans, sismik risk ve akıllı hesaplama alanlarındaki araştırmalarına katkı sunan kişileri tanıyın.">Meet the people contributing to NEMERIQ's research in earthquake engineering, structural performance, seismic risk and intelligent computation.</p>
-    </div>
-  </section>
-  <section class="team-section">
-    <div class="wrap">
-      <div class="eyebrow" data-en="01 / Researchers" data-tr="01 / Araştırmacılar">01 / Researchers</div>
-      <h2 data-en="Research team" data-tr="Araştırma ekibi">Research team</h2>
-      <p class="intro" data-en="Academic researchers and collaborators working across NEMERIQ's research themes." data-tr="NEMERIQ araştırma temaları kapsamında çalışan akademik araştırmacılar ve iş birliği ortakları.">Academic researchers and collaborators working across NEMERIQ's research themes.</p>
-      <div class="team-grid" id="researchers-list"></div>
-      <div class="empty-team" id="researchers-empty" hidden data-en="Researcher profiles will be added here as team members are confirmed." data-tr="Araştırmacı profilleri ekip üyeleri kesinleştikçe burada yayımlanacaktır.">Researcher profiles will be added here as team members are confirmed.</div>
-    </div>
-  </section>
-  <section class="team-section alt">
-    <div class="wrap">
-      <div class="eyebrow" data-en="02 / Students" data-tr="02 / Öğrenciler">02 / Students</div>
-      <h2 data-en="Student researchers" data-tr="Öğrenci araştırmacılar">Student researchers</h2>
-      <p class="intro" data-en="Students contributing to research projects, publications and computational studies." data-tr="Araştırma projelerine, yayınlara ve hesaplamalı çalışmalara katkı sunan öğrenciler.">Students contributing to research projects, publications and computational studies.</p>
-      <div class="team-grid" id="students-list"></div>
-      <div class="empty-team" id="students-empty" hidden data-en="Student profiles will be added here as projects and contributions are confirmed." data-tr="Öğrenci profilleri, projeler ve katkılar kesinleştikçe burada yayımlanacaktır.">Student profiles will be added here as projects and contributions are confirmed.</div>
-      <div class="team-note" data-en="Interested in collaborating with NEMERIQ? Visit the contact section to learn more about research collaboration." data-tr="NEMERIQ ile iş birliği yapmak ister misiniz? Araştırma iş birlikleri hakkında bilgi almak için iletişim bölümünü ziyaret edin.">Interested in collaborating with NEMERIQ? Visit the contact section to learn more about research collaboration.</div>
-    </div>
-  </section>
+<section class="hero"><div class="wrap"><div class="eyebrow" data-en="NEMERIQ / People" data-tr="NEMERIQ / Ekip">NEMERIQ / People</div><h1 data-en="Researchers & Students" data-tr="Araştırmacılar ve Öğrenciler">Researchers & Students</h1><p data-en="Meet the researchers and graduate students contributing to NEMERIQ's work in earthquake engineering, structural assessment and intelligent engineering solutions." data-tr="Deprem mühendisliği, yapı değerlendirmesi ve akıllı mühendislik çözümleri alanlarında NEMERIQ çalışmalarına katkı sunan araştırmacıları ve lisansüstü öğrencileri tanıyın.">Meet the researchers and graduate students contributing to NEMERIQ's work in earthquake engineering, structural assessment and intelligent engineering solutions.</p></div></section>
+
+<section class="section"><div class="wrap"><div class="eyebrow" data-en="Founder" data-tr="Kurucu">Founder</div><h2 data-en="Research leadership" data-tr="Araştırma liderliği">Research leadership</h2><div class="founder"><div class="avatar">OFN</div><div><div class="role" data-en="Founder & Principal Investigator" data-tr="Kurucu ve Yürütücü">Founder & Principal Investigator</div><h3>Ömer Faruk Nemutlu, Ph.D.</h3><div class="affil" data-en="Bingöl University · Department of Civil Engineering" data-tr="Bingöl Üniversitesi · İnşaat Mühendisliği Bölümü">Bingöl University · Department of Civil Engineering</div><p data-en="Research interests include earthquake engineering, structural dynamics, seismic risk, computational methods and artificial intelligence in civil engineering." data-tr="Araştırma alanları deprem mühendisliği, yapı dinamiği, sismik risk, hesaplamalı yöntemler ve inşaat mühendisliğinde yapay zekâyı kapsamaktadır.">Research interests include earthquake engineering, structural dynamics, seismic risk, computational methods and artificial intelligence in civil engineering.</p></div></div></div></section>
+
+<section class="section alt"><div class="wrap"><div class="eyebrow" data-en="Graduate Students" data-tr="Lisansüstü Öğrenciler">Graduate Students</div><h2 data-en="Student researchers" data-tr="Öğrenci araştırmacılar">Student researchers</h2><p class="intro" data-en="Graduate students working on structural engineering and earthquake engineering topics under NEMERIQ research supervision." data-tr="NEMERIQ araştırma danışmanlığı kapsamında yapı ve deprem mühendisliği konularında çalışan lisansüstü öğrenciler.">Graduate students working on structural engineering and earthquake engineering topics under NEMERIQ research supervision.</p>
+<div class="grid">
+<article class="card"><div class="avatar">İA</div><div class="role">M.Sc. Student</div><h3>İbrahim Aydın</h3><div class="affil">Bingöl University · Department of Civil Engineering</div><div class="label" data-en="Research Area" data-tr="Araştırma Alanı">Research Area</div><p data-en="Assessment and analysis of existing reinforced concrete buildings" data-tr="Mevcut betonarme binaların değerlendirilmesi ve analizi">Assessment and analysis of existing reinforced concrete buildings</p><div class="label" data-en="Master's Thesis" data-tr="Yüksek Lisans Tezi">Master's Thesis</div><p class="thesis" data-en="Comparative Analysis of the Structural Behavior of a Reinforced Concrete School Building Before and After Strengthening" data-tr="Betonarme Bir Okul Binasının Güçlendirme Öncesi ve Sonrası Yapısal Davranışının Karşılaştırmalı Analizi">Comparative Analysis of the Structural Behavior of a Reinforced Concrete School Building Before and After Strengthening</p></article>
+</div>
+<div class="notice" data-en="Additional researcher and student profiles can be added to this page as the team grows." data-tr="Ekip büyüdükçe bu sayfaya yeni araştırmacı ve öğrenci profilleri eklenebilir.">Additional researcher and student profiles can be added to this page as the team grows.</div>
+</div></section>
+
+<section class="section contact"><div class="wrap"><div class="eyebrow" data-en="Collaboration" data-tr="İş Birliği">Collaboration</div><h2 data-en="Research with NEMERIQ" data-tr="NEMERIQ ile araştırma">Research with NEMERIQ</h2><p data-en="NEMERIQ welcomes academic collaboration in earthquake engineering, structural assessment, computational engineering and intelligent solutions." data-tr="NEMERIQ; deprem mühendisliği, yapı değerlendirmesi, hesaplamalı mühendislik ve akıllı çözümler alanlarında akademik iş birliklerine açıktır.">NEMERIQ welcomes academic collaboration in earthquake engineering, structural assessment, computational engineering and intelligent solutions.</p><a class="btn" href="index.html#contact" data-en="Contact NEMERIQ →" data-tr="NEMERIQ ile iletişim →">Contact NEMERIQ →</a></div></section>
 </main>
-<footer>
-  <div class="wrap footerrow">
-    <span>© 2026 NEMERIQ · <span data-en="Academic research initiative" data-tr="Akademik araştırma girişimi">Academic research initiative</span></span>
-    <span data-en="Independent academic initiative · Not an institutional university website" data-tr="Bağımsız akademik girişim · Üniversitenin kurumsal web sitesi değildir">Independent academic initiative · Not an institutional university website</span>
-  </div>
-</footer>
-<script src="team-data.js"></script>
-<script>
-  let current = 'en';
-  const nav = document.getElementById('nav');
-  const langButton = document.getElementById('lang');
-  const menuButton = document.getElementById('menu');
-  const team = window.NEMERIQ_TEAM || { researchers: [], students: [] };
-
-  function localized(value) {
-    if (typeof value === 'string') return value;
-    return value && (value[current] || value.en || value.tr) || '';
-  }
-
-  function addText(parent, tag, className, value) {
-    const el = document.createElement(tag);
-    if (className) el.className = className;
-    el.textContent = localized(value);
-    parent.appendChild(el);
-    return el;
-  }
-
-  function renderProfiles(items, listId, emptyId) {
-    const list = document.getElementById(listId);
-    const empty = document.getElementById(emptyId);
-    list.replaceChildren();
-    empty.hidden = items.length > 0;
-    items.forEach(person => {
-      const card = document.createElement('article');
-      card.className = 'person-card';
-      const initials = (person.name || 'N').trim().split(/\s+/).slice(0, 2).map(part => part[0]).join('').toUpperCase();
-      const mark = addText(card, 'div', 'person-mark', initials);
-      mark.setAttribute('aria-hidden', 'true');
-      addText(card, 'h3', '', person.name || '');
-      if (person.role) addText(card, 'div', 'person-role', person.role);
-      if (person.affiliation) addText(card, 'div', 'person-affiliation', person.affiliation);
-      if (person.bio) addText(card, 'p', 'person-bio', person.bio);
-      if (Array.isArray(person.interests) && person.interests.length) {
-        const tags = document.createElement('div');
-        tags.className = 'person-tags';
-        person.interests.forEach(item => addText(tags, 'span', 'person-tag', item));
-        card.appendChild(tags);
-      }
-      if (Array.isArray(person.links) && person.links.length) {
-        const links = document.createElement('div');
-        links.className = 'person-links';
-        person.links.forEach(link => {
-          if (!link || !link.url || !link.label) return;
-          const a = document.createElement('a');
-          a.href = link.url;
-          a.textContent = link.label;
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-          links.appendChild(a);
-        });
-        if (links.childElementCount) card.appendChild(links);
-      }
-      list.appendChild(card);
-    });
-  }
-
-  function renderAll() {
-    document.querySelectorAll('[data-en][data-tr]').forEach(el => {
-      el.textContent = el.dataset[current];
-    });
-    document.documentElement.lang = current;
-    langButton.textContent = current === 'en' ? 'TR' : 'EN';
-    langButton.setAttribute('aria-label', current === 'en' ? 'Switch to Turkish' : 'İngilizceye geç');
-    renderProfiles(team.researchers || [], 'researchers-list', 'researchers-empty');
-    renderProfiles(team.students || [], 'students-list', 'students-empty');
-  }
-
-  langButton.addEventListener('click', () => {
-    current = current === 'en' ? 'tr' : 'en';
-    renderAll();
-  });
-  menuButton.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menuButton.setAttribute('aria-expanded', String(open));
-  });
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    nav.classList.remove('open');
-    menuButton.setAttribute('aria-expanded', 'false');
-  }));
-  renderAll();
-</script>
-</body>
-</html>
+<footer><div class="wrap footerrow"><span>© 2026 NEMERIQ</span><span data-en="Nemutlu Engineering Research & Intelligence" data-tr="Nemutlu Mühendislik Araştırmaları ve Zekâ">Nemutlu Engineering Research & Intelligence</span></div></footer>
+<script>let current='en';const lang=document.getElementById('lang'),menu=document.getElementById('menu'),nav=document.getElementById('nav');lang.addEventListener('click',()=>{current=current==='en'?'tr':'en';document.documentElement.lang=current;document.querySelectorAll('[data-en][data-tr]').forEach(el=>el.textContent=el.dataset[current]);lang.textContent=current==='en'?'TR':'EN';});menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));</script>
+</body></html>
