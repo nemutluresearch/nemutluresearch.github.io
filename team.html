@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Researchers & Students | NEMERIQ</title>
+  <meta name="description" content="Meet the researchers and students contributing to NEMERIQ's work in earthquake engineering, structural dynamics, seismic risk and intelligent computation.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="brand" aria-label="NEMERIQ home">
+      <svg viewBox="0 0 48 60" fill="none" aria-hidden="true"><path d="M3 55V5L45 55V5" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M3 30H12L18 18L26 42L34 30H45" stroke="#38bdf8" stroke-width="3"/></svg>
+      <div>NEMER<span>IQ</span></div>
+    </a>
+    <nav class="navlinks" id="nav" aria-label="Main navigation">
+      <a href="index.html#research" data-en="Research" data-tr="Araştırma">Research</a>
+      <a href="index.html#projects" data-en="Projects" data-tr="Projeler">Projects</a>
+      <a href="index.html#solutions" data-en="Solutions" data-tr="Çözümler">Solutions</a>
+      <a href="index.html#publications" data-en="Publications" data-tr="Yayınlar">Publications</a>
+      <a href="team.html" aria-current="page" data-en="Team" data-tr="Ekip">Team</a>
+      <a href="index.html#founder" data-en="Founder" data-tr="Kurucu">Founder</a>
+      <a href="index.html#contact" data-en="Contact" data-tr="İletişim">Contact</a>
+    </nav>
+    <div class="navcontrols">
+      <button class="lang" id="lang" aria-label="Switch language">TR</button>
+      <button class="menu" id="menu" aria-controls="nav" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow" data-en="NEMERIQ / PEOPLE" data-tr="NEMERIQ / EKİP">NEMERIQ / PEOPLE</div>
+      <h1 data-en="Researchers & Students" data-tr="Araştırmacılar ve Öğrenciler">Researchers & Students</h1>
+      <p data-en="Meet the people contributing to NEMERIQ's research in earthquake engineering, structural performance, seismic risk and intelligent computation." data-tr="NEMERIQ'in deprem mühendisliği, yapısal performans, sismik risk ve akıllı hesaplama alanlarındaki araştırmalarına katkı sunan kişileri tanıyın.">Meet the people contributing to NEMERIQ's research in earthquake engineering, structural performance, seismic risk and intelligent computation.</p>
+    </div>
+  </section>
+  <section class="team-section">
+    <div class="wrap">
+      <div class="eyebrow" data-en="01 / Researchers" data-tr="01 / Araştırmacılar">01 / Researchers</div>
+      <h2 data-en="Research team" data-tr="Araştırma ekibi">Research team</h2>
+      <p class="intro" data-en="Academic researchers and collaborators working across NEMERIQ's research themes." data-tr="NEMERIQ araştırma temaları kapsamında çalışan akademik araştırmacılar ve iş birliği ortakları.">Academic researchers and collaborators working across NEMERIQ's research themes.</p>
+      <div class="team-grid" id="researchers-list"></div>
+      <div class="empty-team" id="researchers-empty" hidden data-en="Researcher profiles will be added here as team members are confirmed." data-tr="Araştırmacı profilleri ekip üyeleri kesinleştikçe burada yayımlanacaktır.">Researcher profiles will be added here as team members are confirmed.</div>
+    </div>
+  </section>
+  <section class="team-section alt">
+    <div class="wrap">
+      <div class="eyebrow" data-en="02 / Students" data-tr="02 / Öğrenciler">02 / Students</div>
+      <h2 data-en="Student researchers" data-tr="Öğrenci araştırmacılar">Student researchers</h2>
+      <p class="intro" data-en="Students contributing to research projects, publications and computational studies." data-tr="Araştırma projelerine, yayınlara ve hesaplamalı çalışmalara katkı sunan öğrenciler.">Students contributing to research projects, publications and computational studies.</p>
+      <div class="team-grid" id="students-list"></div>
+      <div class="empty-team" id="students-empty" hidden data-en="Student profiles will be added here as projects and contributions are confirmed." data-tr="Öğrenci profilleri, projeler ve katkılar kesinleştikçe burada yayımlanacaktır.">Student profiles will be added here as projects and contributions are confirmed.</div>
+      <div class="team-note" data-en="Interested in collaborating with NEMERIQ? Visit the contact section to learn more about research collaboration." data-tr="NEMERIQ ile iş birliği yapmak ister misiniz? Araştırma iş birlikleri hakkında bilgi almak için iletişim bölümünü ziyaret edin.">Interested in collaborating with NEMERIQ? Visit the contact section to learn more about research collaboration.</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap footerrow">
+    <span>© 2026 NEMERIQ · <span data-en="Academic research initiative" data-tr="Akademik araştırma girişimi">Academic research initiative</span></span>
+    <span data-en="Independent academic initiative · Not an institutional university website" data-tr="Bağımsız akademik girişim · Üniversitenin kurumsal web sitesi değildir">Independent academic initiative · Not an institutional university website</span>
+  </div>
+</footer>
+<script src="team-data.js"></script>
+<script>
+  let current = 'en';
+  const nav = document.getElementById('nav');
+  const langButton = document.getElementById('lang');
+  const menuButton = document.getElementById('menu');
+  const team = window.NEMERIQ_TEAM || { researchers: [], students: [] };
+
+  function localized(value) {
+    if (typeof value === 'string') return value;
+    return value && (value[current] || value.en || value.tr) || '';
+  }
+
+  function addText(parent, tag, className, value) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    el.textContent = localized(value);
+    parent.appendChild(el);
+    return el;
+  }
+
+  function renderProfiles(items, listId, emptyId) {
+    const list = document.getElementById(listId);
+    const empty = document.getElementById(emptyId);
+    list.replaceChildren();
+    empty.hidden = items.length > 0;
+    items.forEach(person => {
+      const card = document.createElement('article');
+      card.className = 'person-card';
+      const initials = (person.name || 'N').trim().split(/\s+/).slice(0, 2).map(part => part[0]).join('').toUpperCase();
+      const mark = addText(card, 'div', 'person-mark', initials);
+      mark.setAttribute('aria-hidden', 'true');
+      addText(card, 'h3', '', person.name || '');
+      if (person.role) addText(card, 'div', 'person-role', person.role);
+      if (person.affiliation) addText(card, 'div', 'person-affiliation', person.affiliation);
+      if (person.bio) addText(card, 'p', 'person-bio', person.bio);
+      if (Array.isArray(person.interests) && person.interests.length) {
+        const tags = document.createElement('div');
+        tags.className = 'person-tags';
+        person.interests.forEach(item => addText(tags, 'span', 'person-tag', item));
+        card.appendChild(tags);
+      }
+      if (Array.isArray(person.links) && person.links.length) {
+        const links = document.createElement('div');
+        links.className = 'person-links';
+        person.links.forEach(link => {
+          if (!link || !link.url || !link.label) return;
+          const a = document.createElement('a');
+          a.href = link.url;
+          a.textContent = link.label;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          links.appendChild(a);
+        });
+        if (links.childElementCount) card.appendChild(links);
+      }
+      list.appendChild(card);
+    });
+  }
+
+  function renderAll() {
+    document.querySelectorAll('[data-en][data-tr]').forEach(el => {
+      el.textContent = el.dataset[current];
+    });
+    document.documentElement.lang = current;
+    langButton.textContent = current === 'en' ? 'TR' : 'EN';
+    langButton.setAttribute('aria-label', current === 'en' ? 'Switch to Turkish' : 'İngilizceye geç');
+    renderProfiles(team.researchers || [], 'researchers-list', 'researchers-empty');
+    renderProfiles(team.students || [], 'students-list', 'students-empty');
+  }
+
+  langButton.addEventListener('click', () => {
+    current = current === 'en' ? 'tr' : 'en';
+    renderAll();
+  });
+  menuButton.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }));
+  renderAll();
+</script>
+</body>
+</html>

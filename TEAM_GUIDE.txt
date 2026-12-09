@@ -1,0 +1,16 @@
+NEMERIQ — TEAM PROFILE ENTRY GUIDE
+
+To add a person, open team-data.js and add a profile object inside either the researchers array or students array.
+
+Suggested information to prepare for each person:
+1. Full name
+2. Role (e.g. Researcher, PhD student, MSc student, undergraduate researcher)
+3. University / department / affiliation
+4. Short biography (2–3 sentences)
+5. Research interests
+6. Optional public profile links (ORCID, Google Scholar, LinkedIn, personal website)
+7. Optional portrait photo (only if the person agrees to public display)
+
+Keep both English and Turkish text where the field supports translations. Do not add private phone numbers, home addresses, student IDs, or other non-public personal details.
+
+If you prefer, simply send the details to the site maintainer and the page can be updated without editing the code yourself.
